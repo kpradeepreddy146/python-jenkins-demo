@@ -1,2 +1,2 @@
-print("Hello! Jenkins is connected to my Python project.")
+print("Automatic Jenkins build is working!")
 
